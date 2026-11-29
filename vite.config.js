@@ -18,4 +18,6 @@ const devApi = (env) => ({
   }
 })
 
-export default defineConfig(({ mode }) => ({ plugins: [react(), devApi(loadEnv(mode, process.cwd(), ''))] }))
+export default defineConfig(({ mode }) => ({ plugins: [react(), devApi(loadEnv(mode, process.cwd(), ''))],
+  test: { include: ['tests/**/*.test.js'] }
+}))
