@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowUp, Clapperboard } from 'lucide-react'
 
 const COLUMNS = [
-  { title: 'Discover', links: [['/', 'Home'], ['/explore', 'Explore'], ['/mood', 'Mood Finder'], ['/roulette', 'Movie Roulette'], ['/quiz', 'Guess the Movie'], ['/daily', 'Daily Challenge'], ['/gems', 'Hidden Gems'], ['/compare', 'Compare Movies']] },
+  { title: 'Discover', links: [['/', 'Home'], ['/explore', 'Explore'], ['/mood', 'Mood Finder'], ['/roulette', 'Movie Roulette'], ['/quiz', 'Guess the Movie'], ['/daily', 'Daily Challenge'], ['/gems', 'Hidden Gems'], ['/compare', 'Compare Movies'], ['/ai', 'AI Search']] },
   { title: 'Your Space', links: [['/watchlist', 'My Watchlist'], ['/profile', 'Profile & Stats'], ['/wrapped', 'CineWrapped']] },
   { title: 'Account', links: [['/login', 'Log in'], ['/signup', 'Create account']] }
 ]

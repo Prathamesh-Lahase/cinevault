@@ -4,7 +4,7 @@ import { ChevronDown, Clapperboard, Menu, Search, User, X } from 'lucide-react'
 import { useApp } from '../context/AppContext'
 
 const main = [['/', 'Home'], ['/explore', 'Explore'], ['/watchlist', 'My Watchlist'], ['/mood', 'Mood Finder'], ['/roulette', 'Roulette'], ['/profile', 'Profile']]
-const more = [['/daily', 'Daily Challenge'], ['/quiz', 'Guess the Movie'], ['/gems', 'Hidden Gems'], ['/compare', 'Compare Movies']]
+const more = [['/daily', 'Daily Challenge'], ['/quiz', 'Guess the Movie'], ['/gems', 'Hidden Gems'], ['/compare', 'Compare Movies'], ['/ai', 'AI Search']]
 
 export default function Navbar() {
   const { user } = useApp()

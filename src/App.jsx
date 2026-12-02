@@ -17,6 +17,7 @@ const Person = lazy(() => import('./pages/Person'))
 const Daily = lazy(() => import('./pages/Daily'))
 const Gems = lazy(() => import('./pages/Gems'))
 const Compare = lazy(() => import('./pages/Compare'))
+const AiSearch = lazy(() => import('./pages/AiSearch'))
 const Quiz = lazy(() => import('./pages/Quiz'))
 const Wrapped = lazy(() => import('./pages/Wrapped'))
 
@@ -43,6 +44,7 @@ export default function App() {
           <Route path="daily" element={<Daily />} />
           <Route path="gems" element={<Gems />} />
           <Route path="compare" element={<Compare />} />
+          <Route path="ai" element={<AiSearch />} />
           <Route path="quiz" element={<Quiz />} />
           <Route path="wrapped" element={<Protected><Wrapped /></Protected>} />
           <Route path="watchlist" element={<Protected><Watchlist /></Protected>} />

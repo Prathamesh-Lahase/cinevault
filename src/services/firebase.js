@@ -36,6 +36,7 @@ if (config.apiKey && config.projectId && config.appId) {
       },
       saveShared: (uid, name, data) => setDoc(doc(db, 'shared', uid), { name, items: data.items.map(pub), collections: data.collections, updatedAt: Date.now() }),
       removeShared: (uid) => deleteDoc(doc(db, 'shared', uid)),
+      getIdToken: async () => auth.currentUser?.getIdToken(),
       resendVerification: () => sendEmailVerification(auth.currentUser),
       refresh: async () => {
         const u = auth.currentUser

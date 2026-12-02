@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { Search } from 'lucide-react'
 import { tmdb } from '../services/tmdb'
 import { useFetch } from '../hooks/useFetch'
@@ -47,6 +47,7 @@ export default function Explore() {
         <Search size={18} className="absolute left-3 top-3 text-mute" />
         <input value={qin} onChange={(e) => setQin(e.target.value)} placeholder={`Search ${type === 'movie' ? 'movies' : 'TV shows'} by title`} aria-label="Search" className="input !py-3 !pl-10" />
       </form>
+      <p className="mt-2 text-xs text-mute">Can’t remember the title? <Link to="/ai" className="text-gold hover:underline">Describe it with AI</Link></p>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <div className="flex overflow-hidden rounded-lg border border-white/10">
           {[['movie', 'Movies'], ['tv', 'TV Shows']].map(([v, l]) => <button key={v} onClick={() => { setType(v); setGenre(''); setPage(1) }} className={`px-4 py-2 text-sm font-medium ${type === v ? 'bg-gold text-black' : 'bg-surface text-mute hover:text-white'}`}>{l}</button>)}
